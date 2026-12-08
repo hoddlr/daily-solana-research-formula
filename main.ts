@@ -12,9 +12,9 @@ const FORMULA: string =
   "08:00 filter: liquidity \u2265$50k, volume \u2265$100k, holders \u2265500, top-10 \u226430%, RugCheck \u226570. " +
   "Jupiter checks quote depth; Solscan verifies mint/freeze authority. " +
   "Score=40% liquidity+30% volume+30% holder growth. " +
-  "Telegram alerts only score \u226575 with 1h move \u22658% or holders +20%; one alert/token/6h; " +
-  "GPT-4o-mini writes the 21:00 digest. " +
-  "Stale >5min skips the token; 3 failed retries halt the loop and page the operator; " +
+  "Hourly recheck; Telegram alerts only score \u226575 with 1h move \u22658% or holders +20%; one alert/token/6h; " +
+  "cheap GPT-4o-mini writes the 21:00 digest. " +
+  "Stale >5min skips the token; 3 failed retries with backoff halt the loop and page the operator; " +
   "Helius down: public RPC fallback. Never trade on an alert alone.";
 
 const OUTPUT_PATH = "/output/entry.txt";

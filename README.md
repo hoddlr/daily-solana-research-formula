@@ -15,7 +15,7 @@ competition](https://make.fun/c/u-cukimbekk-the-daily-solana-research-formula-62
 node main.ts
 ```
 
-The program writes the single formula text (550 characters) to
+The program writes the single formula text (585 characters) to
 `/output/entry.txt` and is deterministic: repeated runs produce
 byte-identical output.
 
